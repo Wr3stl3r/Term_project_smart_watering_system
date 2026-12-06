@@ -1,5 +1,5 @@
-const int SensorPin = A0; // this is the pump pin.
-const int PumpPin = 7; // this is the sensor pin.
+const int SensorPin = A0; // this is the sensor pin.
+const int PumpPin = 7; // this is the pump pin.
 
 const int PumpON = HIGH;  // Set these high and low depending on what your relay is. In our group some of us have relay
 const int PumpOFF = LOW;   // active high and others have relay active low so swap these for what your relay is.
